@@ -13,7 +13,7 @@ describe('summarizeTodos', () => {
       total: 3,
       done: 1,
       pending: 2,
-      percentDone: 50,
+      percentDone: 33,
     })
   })
 
