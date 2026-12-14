@@ -1,0 +1,20 @@
+# Wajib menurut tugas
+.git
+.env
+vendor
+node_modules
+
+# Tidak dibutuhkan di dalam image Laravel
+.github
+.env.*
+!.env.example
+frontend
+tests
+database/database.sqlite
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+.phpunit.result.cache
+Dockerfile
+.dockerignore

@@ -5,7 +5,7 @@
     <title>Daftar Catatan</title>
 </head>
 <body>
-    <h1>Daftar Catatan</h1>
+    <h1>Daftar Catatanku</h1>
 
     <form action="{{ route('todos.store') }}" method="POST">
         @csrf
