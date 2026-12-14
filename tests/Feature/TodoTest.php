@@ -15,7 +15,7 @@ class TodoTest extends TestCase
             'title' => 'Belajar Continuous Integration',
         ]);
 
-        $response->assertRedirect('/salah');
+        $response->assertRedirect('/todos');
 
         $this->assertDatabaseHas('todos', [
             'title' => 'Belajar Continuous Integration',
