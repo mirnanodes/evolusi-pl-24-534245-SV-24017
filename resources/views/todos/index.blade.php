@@ -32,5 +32,7 @@
             </li>
         @endforeach
     </ul>
+
+    {{ $todos->links('pagination::simple-bootstrap-3') }}
 </body>
 </html>
