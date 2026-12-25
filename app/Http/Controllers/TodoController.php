@@ -11,7 +11,7 @@ class TodoController extends Controller
 {
     public function index(): View
     {
-        $todos = Todo::latest()->latest('id')->simplePaginate(50);
+        $todos = Todo::select(['id', 'title', 'is_done'])->latest()->latest('id')->simplePaginate(50);
 
         return view('todos.index', compact('todos'));
     }
