@@ -11,7 +11,7 @@ class TodoController extends Controller
 {
     public function index(): View
     {
-        $todos = Todo::latest()->get();
+        $todos = Todo::latest()->latest('id')->simplePaginate(50);
 
         return view('todos.index', compact('todos'));
     }
@@ -31,13 +31,13 @@ class TodoController extends Controller
     {
         $todo->update(['is_done' => ! $todo->is_done]);
 
-        return redirect()->route('todos.index');
+        return redirect()->back(fallback: route('todos.index'));
     }
 
     public function destroy(Todo $todo): RedirectResponse
     {
         $todo->delete();
 
-        return redirect()->route('todos.index');
+        return redirect()->back(fallback: route('todos.index'));
     }
 }
